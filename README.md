@@ -6,6 +6,12 @@ notifications, offline detection, and a statistics screen built on **MVVM + Live
 Create daily habits, tick them off as you go, get a reminder at a time you choose, and watch the
 streaks build up.
 
+<p align="center">
+  <img src="docs/main-list.png" width="250" alt="Habit list">
+  &nbsp;
+  <img src="docs/statistics.png" width="250" alt="Statistics screen">
+</p>
+
 ---
 
 ## Features
@@ -29,6 +35,19 @@ streaks build up.
 | `AddEditHabitActivity` | Form for a habit — name, description, `TimePicker` for the reminder, horizontal colour palette |
 | `StatisticsActivity` | Three summary cards, range-selectable bar chart, and a 4×7 heatmap of the last 28 days |
 | `SettingsActivity` | Notification toggle, default reminder time, dark mode toggle |
+
+| Add / edit a habit | Search | Delete confirmation |
+| --- | --- | --- |
+| <img src="docs/add-habit.png" width="230" alt="Add new habit"> | <img src="docs/search.png" width="230" alt="Searching habits"> | <img src="docs/delete-confirm.png" width="230" alt="Delete confirmation dialog"> |
+
+### Dark mode
+
+Themed with `values-night` resources and toggled from settings — the preference persists in
+`SharedPreferences`.
+
+| | | |
+| --- | --- | --- |
+| <img src="docs/main-list-dark.png" width="230" alt="Habit list, dark"> | <img src="docs/statistics-dark.png" width="230" alt="Statistics, dark"> | <img src="docs/settings-dark.png" width="230" alt="Settings, dark"> |
 
 ## Architecture
 
@@ -58,6 +77,10 @@ Classes, by role:
 | `NetworkReceiver` | `BroadcastReceiver` for connectivity changes |
 | `HabitAdapter` | `RecyclerView` adapter for the habit list |
 
+<p align="center">
+  <img src="docs/uml.png" width="900" alt="UML class diagram">
+</p>
+
 ### Two details worth calling out
 
 **Streaks.** `Habit.getStreak()` counts backwards from today — or from yesterday, if today isn't
@@ -67,6 +90,12 @@ marked yet, so an unfinished day doesn't reset a live streak — and stops at th
 `AlarmReceiver` re-arms itself for +24h each time it fires. It also listens for `BOOT_COMPLETED`,
 reloads every habit from Firestore and rebuilds the whole reminder schedule, so reminders aren't
 silently lost when the phone restarts.
+
+Scheduling a single reminder, including the "that time already passed today" case:
+
+<p align="center">
+  <img src="docs/reminder-flow.png" width="270" alt="scheduleHabitReminder control flow">
+</p>
 
 ## Data
 
