@@ -81,7 +81,7 @@ Classes, by role:
   <img src="docs/uml.png" width="900" alt="UML class diagram">
 </p>
 
-### Two details worth calling out
+### Implementation notes
 
 **Streaks.** `Habit.getStreak()` counts backwards from today - or from yesterday, if today isn't
 marked yet, so an unfinished day doesn't reset a live streak - and stops at the first gap.
