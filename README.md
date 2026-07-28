@@ -16,23 +16,23 @@ streaks build up.
 
 ## Features
 
-- **Habit management** — create, edit and delete habits, each with a name, description, colour and
+- **Habit management** - create, edit and delete habits, each with a name, description, colour and
   reminder time
-- **Daily completion** — tick a habit off for today straight from the list
-- **Streaks** — consecutive-day counts, computed from the completion history
-- **Statistics** — totals, best streak, a bar chart over 7 days / 30 days / all time, and a 28-day
+- **Daily completion** - tick a habit off for today straight from the list
+- **Streaks** - consecutive-day counts, computed from the completion history
+- **Statistics** - totals, best streak, a bar chart over 7 days / 30 days / all time, and a 28-day
   heatmap
-- **Reminders** — per-habit daily notifications, rescheduled automatically after device reboot
-- **Offline awareness** — detects connectivity loss and re-syncs when the connection returns
-- **Search** — filter habits by name or description
-- **Settings** — notification toggle, default reminder time, dark mode
+- **Reminders** - per-habit daily notifications, rescheduled automatically after device reboot
+- **Offline awareness** - detects connectivity loss and re-syncs when the connection returns
+- **Search** - filter habits by name or description
+- **Settings** - notification toggle, default reminder time, dark mode
 
 ## Screens
 
 | Screen | Contents |
 | --- | --- |
 | `MainActivity` | Habit list in a `RecyclerView` with Material cards, `SearchView`, per-habit completion checkbox, FAB to add |
-| `AddEditHabitActivity` | Form for a habit — name, description, `TimePicker` for the reminder, horizontal colour palette |
+| `AddEditHabitActivity` | Form for a habit - name, description, `TimePicker` for the reminder, horizontal colour palette |
 | `StatisticsActivity` | Three summary cards, range-selectable bar chart, and a 4×7 heatmap of the last 28 days |
 | `SettingsActivity` | Notification toggle, default reminder time, dark mode toggle |
 
@@ -42,7 +42,7 @@ streaks build up.
 
 ### Dark mode
 
-Themed with `values-night` resources and toggled from settings — the preference persists in
+Themed with `values-night` resources and toggled from settings - the preference persists in
 `SharedPreferences`.
 
 | | | |
@@ -83,8 +83,8 @@ Classes, by role:
 
 ### Two details worth calling out
 
-**Streaks.** `Habit.getStreak()` counts backwards from today — or from yesterday, if today isn't
-marked yet, so an unfinished day doesn't reset a live streak — and stops at the first gap.
+**Streaks.** `Habit.getStreak()` counts backwards from today - or from yesterday, if today isn't
+marked yet, so an unfinished day doesn't reset a live streak - and stops at the first gap.
 
 **Alarms survive reboots.** From Android M onward a scheduled alarm doesn't repeat on its own, so
 `AlarmReceiver` re-arms itself for +24h each time it fires. It also listens for `BOOT_COMPLETED`,
@@ -120,7 +120,7 @@ Settings stay local in `SharedPreferences`: `notifications_enabled`, `default_re
 **Requirements:** Android Studio, JDK 17+, and a device or emulator on **Android 7.0 (API 24)** or
 newer.
 
-`app/google-services.json` is deliberately not in this repository — it identifies a specific
+`app/google-services.json` is deliberately not in this repository - it identifies a specific
 Firebase project. To build, supply your own:
 
 1. Create a project in the [Firebase console](https://console.firebase.google.com/)
