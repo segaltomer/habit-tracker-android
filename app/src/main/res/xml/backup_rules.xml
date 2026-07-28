@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+   קובץ זה מגדיר איזה נתונים ייגבו כאשר המשתמש יגבה את האפליקציה
+   במקרה שלנו - נגבה הכל
+-->
+<full-backup-content>
+    <!-- נגבה את כל הנתונים של האפליקציה -->
+    <include domain="sharedpref" path="." />
+    <include domain="database" path="." />
+    <include domain="file" path="." />
+</full-backup-content>

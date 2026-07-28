@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+   קובץ זה מגדיר חוקי העברת נתונים למכשיר חדש (Android 12+)
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- אפשר גיבוי לענן -->
+        <include domain="sharedpref" path="." />
+        <include domain="database" path="." />
+        <include domain="file" path="." />
+    </cloud-backup>
+
+    <device-transfer>
+        <!-- אפשר העברה בין מכשירים -->
+        <include domain="sharedpref" path="." />
+        <include domain="database" path="." />
+        <include domain="file" path="." />
+    </device-transfer>
+</data-extraction-rules>

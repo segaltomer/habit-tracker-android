@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- שם האפליקציה -->
+    <string name="app_name">Habit Tracker</string>
+
+    <!-- כותרות מסכים -->
+    <string name="main_title">My Habits</string>
+    <string name="add_habit_title">Add New Habit</string>
+    <string name="edit_habit_title">Edit Habit</string>
+    <string name="statistics_title">Statistics</string>
+    <string name="settings_title">Settings</string>
+
+    <!-- כפתורים -->
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="ok">OK</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+
+    <!-- שדות טופס -->
+    <string name="habit_name">Habit Name</string>
+    <string name="habit_name_label">Habit Name</string>
+    <string name="habit_name_hint">e.g., Morning Run</string>
+    <string name="habit_description">Description</string>
+    <string name="habit_description_label">Description (Optional)</string>
+    <string name="habit_description_hint">e.g., Run for 30 minutes</string>
+    <string name="reminder_time">Reminder Time</string>
+    <string name="choose_color">Choose Color</string>
+    <string name="save_habit">Save Habit</string>
+
+    <!-- מסכים ריקים -->
+    <string name="no_habits_yet">No habits yet…</string>
+    <string name="tap_plus_to_add">Tap + to add your first habit</string>
+
+    <!-- סטטיסטיקות -->
+    <string name="total_habits">Total Habits</string>
+    <string name="completed_today">Completed Today</string>
+    <string name="current_streak">Current Streak</string>
+    <string name="days">days</string>
+
+    <!-- הודעות -->
+    <string name="habit_added">Habit added successfully</string>
+    <string name="habit_added_success">Habit added successfully!</string>
+    <string name="habit_updated">Habit updated successfully</string>
+    <string name="habit_updated_success">Habit updated successfully!</string>
+    <string name="habit_deleted">Habit deleted</string>
+    <string name="error_loading">Error loading data</string>
+    <string name="error_saving">Error saving habit</string>
+    <string name="error_name_required">Habit name is required</string>
+
+    <!-- דיאלוגים -->
+    <string name="delete_habit_title">Delete Habit?</string>
+    <string name="delete_habit_message">Are you sure you want to delete this habit? This action cannot be undone.</string>
+    <string name="clear_all_title">Clear All Data?</string>
+    <string name="clear_all_message">This will delete all your habits permanently.</string>
+
+    <!-- הגדרות -->
+    <string name="notifications_enabled">Enable Notifications</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="default_reminder_time">Default Reminder Time</string>
+    <string name="clear_all_data">Clear All Data</string>
+    <string name="export_data">Export Data</string>
+
+    <!-- התראות -->
+    <string name="notification_title">Time for your habit!</string>
+    <string name="notification_text">Don\'t forget: %s</string>
+    <string name="notification_channel_name">Habit Reminders</string>
+    <string name="notification_channel_description">Daily reminders for your habits</string>
+
+    <string-array name="chart_ranges">
+        <item>Last 7 days</item>
+        <item>Last 30 days</item>
+        <item>All time</item>
+    </string-array>
+
+</resources>

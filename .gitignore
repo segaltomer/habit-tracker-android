@@ -1,0 +1,23 @@
+# Firebase project config — contains project ID and API key.
+# Not committed: this project's Firestore has no auth layer, so the config
+# must not be public. See README for how to supply your own.
+/app/google-services.json
+
+# IDE
+.idea/
+
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties

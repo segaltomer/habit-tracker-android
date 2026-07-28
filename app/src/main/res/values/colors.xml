@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- צבעי נושא ראשיים -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- צבעי רקע -->
+    <color name="background_light">#FFF5F5F5</color>
+    <color name="background_dark">#FF121212</color>
+    <color name="surface_light">#FFFFFFFF</color>
+    <color name="surface_dark">#FF1E1E1E</color>
+
+    <!-- צבעי טקסט -->
+    <color name="text_primary_light">#DE000000</color>
+    <color name="text_primary_dark">#FFFFFFFF</color>
+    <color name="text_secondary_light">#99000000</color>
+    <color name="text_secondary_dark">#B3FFFFFF</color>
+
+    <!-- צבעים להרגלים -->
+    <color name="habit_red">#FFE53935</color>
+    <color name="habit_blue">#FF1E88E5</color>
+    <color name="habit_green">#FF43A047</color>
+    <color name="habit_yellow">#FFFDD835</color>
+    <color name="habit_purple">#FF8E24AA</color>
+    <color name="habit_orange">#FFFB8C00</color>
+    <color name="habit_pink">#FFD81B60</color>
+    <color name="habit_teal">#FF00897B</color>
+
+    <!-- צבעי מצב -->
+    <color name="success">#FF4CAF50</color>
+    <color name="error">#FFF44336</color>
+    <color name="warning">#FFFF9800</color>
+    <color name="info">#FF2196F3</color>
+
+    <!-- צבעים נוספים -->
+    <color name="gray_50">#FFFAFAFA</color>
+    <color name="gray_100">#FFF5F5F5</color>
+    <color name="gray_200">#FFEEEEEE</color>
+    <color name="gray_300">#FFE0E0E0</color>
+    <color name="gray_400">#FFBDBDBD</color>
+    <color name="gray_500">#FF9E9E9E</color>
+    <color name="gray_600">#FF757575</color>
+    <color name="gray_700">#FF616161</color>
+    <color name="gray_800">#FF424242</color>
+    <color name="gray_900">#FF212121</color>
+</resources>
